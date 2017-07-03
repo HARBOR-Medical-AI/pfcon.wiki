@@ -89,61 +89,167 @@ The returned JSON string from the call:
 
 ```json
 {
-    "payloadsize": 90,
-    "RESTverb": "POST",
-    "action": "hello",
-    "meta": {
-        "askAbout": "sysinfo",
-        "echoBack": "Hi there!"
-    },
-    "RESTheader": "POST /api/v1/cmd HTTP/1.1\r",
-    "path": "/api/v1/cmd",
-    "status": true,
-    "receivedByServer": [
-        "POST /api/v1/cmd HTTP/1.1\r",
-        "Host: 172.17.0.2:5010\r",
-        "User-Agent: PycURL/7.43.0 libcurl/7.47.0 GnuTLS/3.4.10 zlib/1.2.8 libidn/1.32 librtmp/2.3\r",
-        "Accept: */*\r",
-        "Content-type: application/vnd.collection+json\r",
-        "Content-Length: 90\r",
-        "\r",
-        "{\"payload\": {\"action\": \"hello\", \"meta\": {\"askAbout\": \"sysinfo\", \"echoBack\": \"Hi there!\"}}}"
-    ],
     "d_ret": {
         "sysinfo": {
-            "memory": [
-                67422126080,
-                55895048192,
-                17.1,
-                10516230144,
-                48169099264,
-                14141243392,
-                3601956864,
-                808980480,
-                7927816192,
-                461950976
-            ],
-            "platform": "Linux-4.4.0-64-generic-x86_64-with-Ubuntu-16.04-xenial",
-            "hostname": "ab570dec6043",
-            "cpu_percent": 5.6,
+            "platform": "Linux-4.10.0-26-generic-x86_64-with-Ubuntu-17.04-zesty",
+            "hostname": "pangea",
+            "cpu_percent": 7.6,
             "loadavg": [
-                1.37,
-                1.11,
-                0.99
+                3.95,
+                3.54,
+                3.53
             ],
+            "memory": [
+                67429609472,
+                56682147840,
+                15.9,
+                9461198848,
+                52895141888,
+                10287566848,
+                2281156608,
+                972627968,
+                4100640768,
+                537202688
+            ],
+            "system": "Linux",
+            "cpucount": 24,
+            "machine": "x86_64",
             "uname": [
                 "Linux",
-                "ab570dec6043",
-                "4.4.0-64-generic",
-                "#85-Ubuntu SMP Mon Feb 20 11:50:30 UTC 2017",
+                "pangea",
+                "4.10.0-26-generic",
+                "#30-Ubuntu SMP Tue Jun 27 09:30:12 UTC 2017",
                 "x86_64",
                 "x86_64"
             ],
-            "version": "#85-Ubuntu SMP Mon Feb 20 11:50:30 UTC 2017",
-            "system": "Linux",
-            "cpucount": 24,
-            "machine": "x86_64"
+            "version": "#30-Ubuntu SMP Tue Jun 27 09:30:12 UTC 2017"
         }
+    },
+    "status": true,
+    "d_remote": {
+        "d_ret": {
+            "megalodon-compute": {
+                "d_ret": {
+                    "megalodon-compute": {
+                        "client_json_payload": "{\"payload\": {\"meta\": {\"echoBack\": \"Hi there!\", \"service\": \"megalodon\", \"askAbout\": \"sysinfo\"}, \"action\": \"hello\"}}",
+                        "d_ret": {
+                            "sysinfo": {
+                                "hostname": "megalodon",
+                                "machine": "x86_64",
+                                "loadavg": [
+                                    0.23,
+                                    0.33,
+                                    0.33
+                                ],
+                                "system": "Linux",
+                                "cpu_percent": 4.7,
+                                "memory": [
+                                    67508088832,
+                                    61551775744,
+                                    8.8,
+                                    5079625728,
+                                    55537459200,
+                                    6923558912,
+                                    3967168512,
+                                    1066659840,
+                                    5824344064,
+                                    125284352
+                                ],
+                                "cpucount": 8,
+                                "version": "#28-Ubuntu SMP Wed Jun 14 08:14:34 UTC 2017",
+                                "uname": [
+                                    "Linux",
+                                    "megalodon",
+                                    "4.10.0-24-generic",
+                                    "#28-Ubuntu SMP Wed Jun 14 08:14:34 UTC 2017",
+                                    "x86_64",
+                                    "x86_64"
+                                ],
+                                "platform": "Linux-4.10.0-24-generic-x86_64-with-Ubuntu-17.04-zesty"
+                            },
+                            "name": "pman",
+                            "version": "1.2.0"
+                        },
+                        "meta": {
+                            "service": "megalodon",
+                            "echoBack": "Hi there!",
+                            "askAbout": "sysinfo"
+                        },
+                        "status": true,
+                        "client_json_len": 114,
+                        "RESTheader": "POST //api/v1/cmd/ HTTP/1.1\r",
+                        "path": "//api/v1/cmd",
+                        "payloadsize": 114,
+                        "receivedByServer": [
+                            "POST //api/v1/cmd/ HTTP/1.1\r",
+                            "Host: 10.23.131.183:5010\r",
+                            "User-Agent: PycURL/7.43.0 libcurl/7.52.1 OpenSSL/1.0.2g zlib/1.2.11 libidn2/0.16 libpsl/0.17.0 (+libidn2/0.16) librtmp/2.3\r",
+                            "Accept: */*\r",
+                            "Content-Length: 114\r",
+                            "Content-Type: application/x-www-form-urlencoded\r",
+                            "Via: 1.1 bdcnetsg1\r",
+                            "Connection: Keep-Alive\r",
+                            "X-BlueCoat-Via: c76e5a8a3a50519c\r",
+                            "\r",
+                            "{\"payload\": {\"meta\": {\"echoBack\": \"Hi there!\", \"service\": \"megalodon\", \"askAbout\": \"sysinfo\"}, \"action\": \"hello\"}}"
+                        ],
+                        "action": "hello",
+                        "RESTverb": "POST"
+                    }
+                },
+                "serviceName": "megalodon"
+            },
+            "megalodon-data": {
+                "d_ret": {
+                    "megalodon-data": {
+                        "d_ret": {
+                            "sysinfo": {
+                                "hostname": "megalodon",
+                                "machine": "x86_64",
+                                "loadavg": [
+                                    0.23,
+                                    0.33,
+                                    0.33
+                                ],
+                                "system": "Linux",
+                                "cpu_percent": 4.7,
+                                "memory": [
+                                    67508088832,
+                                    61551775744,
+                                    8.8,
+                                    5079625728,
+                                    55537459200,
+                                    6923558912,
+                                    3967168512,
+                                    1066659840,
+                                    5824344064,
+                                    125284352
+                                ],
+                                "cpucount": 8,
+                                "version": "#28-Ubuntu SMP Wed Jun 14 08:14:34 UTC 2017",
+                                "uname": [
+                                    "Linux",
+                                    "megalodon",
+                                    "4.10.0-24-generic",
+                                    "#28-Ubuntu SMP Wed Jun 14 08:14:34 UTC 2017",
+                                    "x86_64",
+                                    "x86_64"
+                                ],
+                                "platform": "Linux-4.10.0-24-generic-x86_64-with-Ubuntu-17.04-zesty"
+                            },
+                            "name": "pfioh",
+                            "version": "1.2.9"
+                        },
+                        "status": true
+                    }
+                },
+                "serviceName": "megalodon",
+                "status": true
+            }
+        },
+        "status": true,
+        "serviceNameData": "megalodon",
+        "serviceNameCompute": "megalodon"
     }
 }
 ```
