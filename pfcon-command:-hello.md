@@ -23,10 +23,12 @@ The ``msg`` payload of the REST interaction with ``pfcon`` is:
  {  "action": "hello",
          "meta": {
                  "askAbout":     "sysinfo",
-                 "echoBack":     "Hi there!"
+                 "echoBack":     "Hi there!",
+                 "service":      "name/ip of machine hosting pman/pfioh"
          }
  } 
 ```
+Pay particular attention to the ``service`` setting. More on this below.
 
 ## ``hello``
 
