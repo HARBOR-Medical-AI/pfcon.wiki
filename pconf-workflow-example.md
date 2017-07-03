@@ -78,3 +78,17 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
         }
 '
 ```
+
+## NB NB NB
+
+After each workflow call, you need to manually remove the service from the swarm manager, as well as remove the shared directories on the remote server. Also remove the local target directory!
+
+### On remote
+```
+sudo rm -fr /home/tmp/share/key-simpledsapp-1 ; dss testService ; dks
+``` 
+
+### On local
+```
+rm -fr /home/rudolph/tmp/Pictures
+```
