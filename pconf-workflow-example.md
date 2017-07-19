@@ -21,7 +21,7 @@ Using ``pfurl``, a typical start message to ``pfcon`` could be constructed as fo
 ```
 pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg '
         {   "action": "coordinate",
-
+            "threadAction": true,
             "meta-store": {
                         "meta":         "meta-compute",
                         "key":          "jid"
@@ -32,10 +32,10 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
                         "key":          "%meta-store"
                 },
                 "localSource": {
-                        "path":         "/neuro/users/rudolphpienaar/Pictures"
+                        "path":         "/hostFS/pfconFS/source/Pictures"
                 },
                 "localTarget": {
-                        "path":         "/neuro/users/rudolphpienaar/tmp/Pictures"
+                        "path":         "/hostFS/pfconFS/target/Pictures"
                 },
                 "specialHandling": {
                         "op":           "dsplugin"
@@ -49,7 +49,7 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
                         "cleanup":  true
                     }
                 },
-                "service":              "megalodon"
+                "service":              "pangea"
             },
 
             "meta-compute":  {
@@ -73,7 +73,7 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
                             }
                         }
                 },
-                "service":              "megalodon"
+                "service":              "pangea"
             }
         }
 '
