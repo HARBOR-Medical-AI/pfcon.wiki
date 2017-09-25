@@ -37,12 +37,12 @@ Pay particular attention to the ``service`` setting. More on this below.
 Assuming satisfied preconditions, let's say ``hello`` to ``pfcon``. It will in turn ask each of ``pfioh`` and ``pman`` ``hello`` and return the response.
 
 ```bash
-./pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "hello",
     "meta": {
                 "askAbout":     "sysinfo",
                 "echoBack":      "Hi there!",
-                "service":       "megalodon"
+                "service":       "host"
             }
 }'
 ```
