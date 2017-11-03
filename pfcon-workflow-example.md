@@ -35,8 +35,8 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
                         "path":         "/hostFS/pfconFS/source/Pictures"
                 },
                 "localTarget": {
-                        "path":         "/hostFS/pfconFS/target/Pictures"
-                },
+                        "path":         "/hostFS/pfconFS/target/Pictures",
+                        "createDir":    true                },
                 "specialHandling": {
                         "op":           "dsplugin"
                 },
