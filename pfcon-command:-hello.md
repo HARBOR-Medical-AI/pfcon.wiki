@@ -6,7 +6,12 @@ This page describes the ``hello`` command to ``pfcon``. It is used to simply tes
 
 ## Preconditions
 
-* This page assumes that ``pfcon`` is listening on: ``172.17.0.2:5055``.
+* A <tt>HOST_IP</tt> environment variable that denotes the IP of the host housing the service. In Linux, you can do:
+
+```bash
+export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
+```
+
 * Make sure that ``pfcon`` has been started (see [here](https://github.com/FNNDSC/pfcon/wiki/pfcon-startup) for more info)
 
 ```bash
