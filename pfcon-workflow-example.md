@@ -27,7 +27,9 @@ pfcon --forever --httpResponse
 Using ``pfurl``, a typical start message to ``pfcon`` could be constructed as follows:
 
 ```
-pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg '
+pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' --msg '
         {   "action": "coordinate",
             "threadAction":     true,
             "meta-store": {
@@ -92,7 +94,10 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyPars
 ## Query the status of the job
 
 ```
-pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg '
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse --jsonwrapper 'payload' \
+      --msg '
         {   "action":           "status",
             "threadAction":     false,
             "meta": {
