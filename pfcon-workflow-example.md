@@ -79,6 +79,21 @@ pfurl --verb POST --raw --http 10.17.24.163:5005/api/v1/cmd --httpResponseBodyPa
 '
 ```
 
+## Query the status of the job
+
+```
+pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg '
+        {   "action":           "status",
+            "threadAction":     false,
+            "meta": {
+                "remote": {
+                        "key":          "testService"
+                }
+            }
+        }' --quiet --jsonpprintindent 4
+
+```
+
 ## NB NB NB
 
 After each workflow call, you need to manually remove the service from the swarm manager, as well as remove the shared directories on the remote server. Also remove the local target directory!
