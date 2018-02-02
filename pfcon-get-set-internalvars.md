@@ -6,6 +6,12 @@ This page describes how to directly set/get internal variables in `pfcon`. These
 
 ## Preconditions
 
+* A <tt>HOST_IP</tt> environment variable that denotes the IP of the host housing the service. In Linux, you can do:
+
+```bash
+export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
+```
+
 * Make sure that ``pfcon`` has been started (see [here](https://github.com/FNNDSC/pfcon/wiki/pfcon-startup) for more info)
 
 ```bash
