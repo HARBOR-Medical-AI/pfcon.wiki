@@ -35,8 +35,18 @@ Assuming satisfied preconditions, let's get some data in the internal tree dicti
 ./pfurl --verb POST --raw --http ${HOST_IP}:5015/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service",
-                "get":      "value"
+                "var":     "/service/megaldon",
+                "set":     {
+                    "compute": {
+                        "addr": "10.195.149.43",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined"
+                    },
+                    "data": {
+                        "addr": "10.195.149.43",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined"
+                    }
             }
 }'
 ```
@@ -51,13 +61,19 @@ Assuming satisfied preconditions, we can set an entire dictionary of values
 ./pfurl --verb POST --raw --http ${HOST_IP}:5015/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/test2",
+                "var":     "/service/megaldon",
                 "set":     {
-                              "IP": "192.168.1.2",
-                              "aetitle": "aetitle",
-                              "callaetitle": "callaetitle",
-                              "port": "104"
-                           }
+                    "compute": {
+                        "addr": "10.195.149.43",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined"
+                    },
+                    "data": {
+                        "addr": "10.195.149.43",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined"
+                    }
+
             }
 }'
 ```
