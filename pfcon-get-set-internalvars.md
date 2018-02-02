@@ -35,18 +35,8 @@ Assuming satisfied preconditions, let's get some data in the internal tree dicti
 ./pfurl --verb POST --raw --http ${HOST_IP}:5015/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/megaldon",
-                "set":     {
-                    "compute": {
-                        "addr": "10.195.149.43",
-                        "baseURLpath": "api/v1/cmd/",
-                        "status": "undefined"
-                    },
-                    "data": {
-                        "addr": "10.195.149.43",
-                        "baseURLpath": "api/v1/cmd/",
-                        "status": "undefined"
-                    }
+                "var":     "/service",
+                "get":      "value"
             }
 }'
 ```
