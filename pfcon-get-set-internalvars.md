@@ -57,19 +57,19 @@ Assuming satisfied preconditions, we can set an entire dictionary of values
 ./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/megaldon",
+                "var":     "/service/megalodon",
                 "set":     {
                     "compute": {
-                        "addr": "10.195.149.43",
+                        "addr": "10.20.1.71:5010",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined"
                     },
                     "data": {
-                        "addr": "10.195.149.43",
+                        "addr": "10.20.1.71:5055",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined"
                     }
-
+                }
             }
 }'
 ```
