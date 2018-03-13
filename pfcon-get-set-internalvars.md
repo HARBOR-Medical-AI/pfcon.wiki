@@ -73,6 +73,25 @@ Assuming satisfied preconditions, we can set an entire dictionary of values
             }
 }'
 ```
+or
+
+```
+```bash
+./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/swift",
+                "set":     {
+                    "auth_url":                 "http://swift_service:8080/auth/v1.0",
+                    "username":                 "chris:chris1234",
+                    "key":                      "testing",
+                    "container_name":           "users",
+                    "auto_create_container":    true,
+                    "file_storage":             "swift.storage.SwiftStorage"
+                }
+            }
+}'
+```
 
 
 # return payload
