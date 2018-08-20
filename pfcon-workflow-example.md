@@ -55,7 +55,6 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd \
                 "transport": {
                     "mechanism":    "compress",
                     "compress": {
-                        "encoding": "none",
                         "archive":  "zip",
                         "unpack":   true,
                         "cleanup":  true
