@@ -70,8 +70,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd \
                 "threaded": true,
                 "container":   {
                         "target": {
-                            "image":            "fnndsc/pl-simpledsapp",
-                            "cmdParse":         true
+                            "image":            "fnndsc/pl-simpledsapp"
                         },
                         "manager": {
                             "image":            "fnndsc/swarm",
