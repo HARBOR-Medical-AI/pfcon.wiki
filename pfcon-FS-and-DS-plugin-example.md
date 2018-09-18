@@ -28,7 +28,8 @@ docker pull pf-pfdicom_tagsub
 and check versions:
 
 ```bash
-docker run --rm fnndsc/pl-pfdicom_tagextract dcm_tagExtract.py --version  /tmp /tmp 2>/dev/null
+docker run --rm fnndsc/pl-pfdicom_tagextract \
+       dcm_tagExtract.py --version  /tmp /tmp 2>/dev/null
 ```
 
 which should reply with
@@ -40,7 +41,8 @@ Internal pfdicom_tagExtract Version: 2.2.2
 and
 
 ```bash
-docker run --rm fnndsc/pl-pfdicom_tagsub dcm_tagSub.py /tmp /tmp --version 2>/dev/null
+docker run --rm fnndsc/pl-pfdicom_tagsub 
+       dcm_tagSub.py --version /tmp /tmp --version 2>/dev/null
 ```
 
 which should reply with
