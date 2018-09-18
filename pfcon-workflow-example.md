@@ -1,5 +1,8 @@
 # Workflow
 
+## NB!
+This page is deprecated! See the FS/DS example instead.
+
 ## Abstract
 This page presents a sample workflow, demonstrating JSON payload sent to ``pfcon`` and asynchronous status query.
 
