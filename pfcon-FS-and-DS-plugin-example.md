@@ -418,4 +418,4 @@ Using swift, pull the resultant files from swift:
 
 which should pull the files into a tree starting at ``./pull``
 
-*--30--*
+*-30-*
