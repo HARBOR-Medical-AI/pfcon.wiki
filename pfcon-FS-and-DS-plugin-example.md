@@ -21,8 +21,8 @@ apt-get install -y libssl-dev libcurl4-openssl-dev
 * ``pl-pfdicom_tagsub`` and ``pl-pfdicom_tagextract``: Pull the containers and check their internal version numbers:
 
 ```bash
-docker pull pl-pfdicom_tagextract
-docker pull pf-pfdicom_tagsub
+docker pull fnndsc/pl-pfdicom_tagextract
+docker pull fnndsc/pf-pfdicom_tagsub
 ```
 
 and check versions:
