@@ -346,3 +346,76 @@ pfurl \
 } ' --quiet --jsonpprintindent 4
             
 ```
+
+#### Receive
+
+If you are monitoring the containers, you can, in three separate terminals, do:
+
+```
+# In terminal 1:
+docker-compose logs --follow pfcon_service
+
+# In terminal 2:
+docker-compose logs --follow pman_service
+
+# In terminal 3:
+docker-compose logs --follow pfioh_service
+```
+
+If all goes well, in the ``pfcon`` log terminal you should see the tail end of a long output:
+
+```javascript
+
+```        "lsList": [
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-col.txt",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-csv.txt",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-dict.txt",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-raw.txt",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y.json",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/SAG-MPRAGE-220-FOV.jpg",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/index.html",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/input.meta.json",
+            "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/output.meta.json"
+        ],
+        "fullPath": "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data"
+    }
+}
+
+#### Verify
+
+Check the contents of the swift storage:
+
+```bash
+./swiftCtl.sh
+```
+
+and check that the following exists:
+
+```bash
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-col.txt
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-csv.txt
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-dict.txt
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-raw.txt
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y.json
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/SAG-MPRAGE-220-FOV.jpg
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/index.html
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/input.meta.json
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/jobStatus.json
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/jobStatusSummary.json
+chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/output.meta.json
+```
+
+
+### Check the image and index.html
+
+#### Pull the created files
+
+Using swift, pull the resultant files from swift:
+
+```bash
+./swiftCtl.sh -A pull -P chris/feed_1/dircopy_1/pfdicom_tagextract_2/data -O pull
+```
+
+which should pull the files into a tree starting at ``./pull``
+
+*--30--*
