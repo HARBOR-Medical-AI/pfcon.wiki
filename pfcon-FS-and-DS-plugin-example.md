@@ -365,8 +365,7 @@ docker-compose logs --follow pfioh_service
 If all goes well, in the ``pfcon`` log terminal you should see the tail end of a long output:
 
 ```javascript
-
-```        "lsList": [
+      "lsList": [
             "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-col.txt",
             "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-csv.txt",
             "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data/1449c1d-003Y-dict.txt",
@@ -380,6 +379,7 @@ If all goes well, in the ``pfcon`` log terminal you should see the tail end of a
         "fullPath": "chris/feed_1/dircopy_1/pfdicom_tagextract_2/data"
     }
 }
+```
 
 #### Verify
 
