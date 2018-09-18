@@ -1,4 +1,4 @@
-# pfcon FS and DS plugin example
+# pfcon *FS* and *DS* plugin example
 
 ## Abstract
 
