@@ -45,7 +45,7 @@ Saying ``hello`` to ``pfcon`` using ``http``:
 http POST http://${HOST_IP}:5005/api/v1/cmd \
 Content-Type:application/vnd.collection+json \
 Accept:application/vnd.collection+json \
-template:='{  "action": "hello",
+payload:='{  "action": "hello",
     "meta": {
                 "askAbout":     "sysinfo",
                 "echoBack":      "Hi there!",
