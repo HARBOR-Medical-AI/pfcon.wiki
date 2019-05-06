@@ -37,6 +37,23 @@ Pay particular attention to the ``service`` setting. More on this below.
 
 ## ``hello``
 
+### ``http`` calling syntax
+
+Saying ``hello`` to ``pfcon`` using ``http``:
+
+```bash
+http POST http://${HOST_IP}:5005/api/v1/cmd \
+Content-Type:application/vnd.collection+json \
+Accept:application/vnd.collection+json \
+template:='{  "action": "hello",
+    "meta": {
+                "askAbout":     "sysinfo",
+                "echoBack":      "Hi there!",
+                "service":       "host"
+            }
+}'
+```
+
 ### ``pfurl`` calling syntax
 
 Assuming satisfied preconditions, let's say ``hello`` to ``pfcon``. It will in turn ask each of ``pfioh`` and ``pman`` ``hello`` and return the response.
