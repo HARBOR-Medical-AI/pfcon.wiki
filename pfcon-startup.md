@@ -1,5 +1,7 @@
 # ``pfcon`` startup
 
+# WARNING THIS PAGE IS OBSOLETE!!!
+
 ## Abstract
 
 This page provides the ``startup`` instructions for ``pfcon``, as well as what to expect/see once ``pfcon`` has started.
