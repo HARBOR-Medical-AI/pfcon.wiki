@@ -90,7 +90,7 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 
 | Terminal 1        | Terminal 2       |
 | ---------------   | ---------------- | 
-|  (wait)           |  |
+| `# (leave this as is)` | `# (leave this as is)` |
 
 | Terminal 2      | Terminal 3       |
 | --------------- | ---------------- | 
