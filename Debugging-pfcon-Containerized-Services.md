@@ -69,11 +69,11 @@ Now, do
 | `unmake ;`     |                  |
 | `sudo rm -fr FS ;`|                  |
 | `rm -fr FS ;`     |                  |
-| `make -d     | (nothing)        |
+| `make -d `    | (nothing)        |
 
 | Terminal 2      | Terminal 3       |
 | --------------- | ---------------- | 
-| (nothing) | (nothing) | 
+| (  do nothing  ) | (nothing) | 
 
 Wait for execution in Terminal 1 to stop after ``pfcon`` has been restarted in interactive mode by the ``make`` script. Now, we can restart ``pfioh`` and ``pman`` (in that order).
 
