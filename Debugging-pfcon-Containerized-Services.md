@@ -69,11 +69,11 @@ Now, do
 | `unmake ;`     |                  |
 | `sudo rm -fr FS ;`|                  |
 | `rm -fr FS ;`     |                  |
-| `make -d `    | `(  do nothing )` |
+| `make -d `    | `# (  do nothing  )` |
 
 | Terminal 2      | Terminal 3       |
 | --------------- | ---------------- | 
-| `(  do nothing )` | `(  do nothing )` | 
+| `# (  do nothing  )` | `# (  do nothing  )` | 
 
 Wait for execution in Terminal 1 to stop after ``pfcon`` has been restarted in interactive mode by the ``make`` script. Now, we can restart ``pfioh`` and ``pman`` (in that order).
 
@@ -90,8 +90,6 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 
 | Terminal 1        | Terminal 2       |
 | ---------------   | ---------------- | 
-|                   |   |
-|                   |              |
 |  (wait)           |  |
 
 | Terminal 2      | Terminal 3       |
@@ -107,7 +105,8 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 Assuming satisfied preconditions, let's say ``hello`` to ``pfcon``. It will in turn ask each of ``pfioh`` and ``pman`` ``hello`` and return the response.
 
 ```bash
-./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
+pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "hello",
     "meta": {
                 "askAbout":     "sysinfo",
