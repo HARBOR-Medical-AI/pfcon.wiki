@@ -97,6 +97,7 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 | `# First do this`  | `# And then do this`    | 
 | `make -r pfioh local` | `make -r pman local`   |
 
+*NB only use __local__ if you are running locally built images, other wise do not use it!*
 
 ## Call ``pfcon``
 
