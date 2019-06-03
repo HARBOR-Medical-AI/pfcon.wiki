@@ -107,7 +107,11 @@ Assuming satisfied preconditions, let's say ``hello`` to ``pfcon``. It will in t
 
 ```bash
 export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
-pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
 '{  "action": "hello",
     "meta": {
                 "askAbout":     "sysinfo",
