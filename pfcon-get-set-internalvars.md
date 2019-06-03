@@ -58,7 +58,11 @@ pfurl --verb POST --raw \
 Assuming satisfied preconditions, we can set an entire dictionary of values
 
 ```bash
-./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
 '{  "action": "internalctl",
     "meta": {
                 "var":     "/service/megalodon",
@@ -80,7 +84,11 @@ Assuming satisfied preconditions, we can set an entire dictionary of values
 or
 
 ```bash
-./pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
 '{  "action": "internalctl",
     "meta": {
                 "var":     "/swift",
