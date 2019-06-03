@@ -51,6 +51,70 @@ pfurl --verb POST --raw \
 }'
 ```
 
+which should return
+
+```json
+{                                                                                                                    
+    "d_ret": {                                                                                                       
+        "service": {                                                                                                 
+            "host": {                                                                                                
+                "compute": {                                                                                         
+                    "addr": "172.20.0.4:5010",                                                                       
+                    "authToken": "password",                                                                         
+                    "baseURLpath": "api/v1/cmd/",                                                                    
+                    "status": "undefined"                                                                            
+                },                                                                                                   
+                "data": {                                                                                            
+                    "addr": "172.20.0.2:5055",                                                                       
+                    "authToken": "password",                                                                         
+                    "baseURLpath": "api/v1/cmd/",                                                                    
+                    "status": "undefined"                                                                            
+                }                                                                                                    
+            },                                                                                                       
+            "localhost": {                                                                                           
+                "compute": {                                                                                         
+                    "addr": "127.0.0.1:5010",                                                                        
+                    "baseURLpath": "api/v1/cmd/",                                                                    
+                    "status": "undefined"                                                                            
+                },                                                                                                   
+                "data": {                                                                                            
+                    "addr": "127.0.0.1:5055",                                                                        
+                    "baseURLpath": "api/v1/cmd/",                                                                    
+                    "status": "undefined"                                                                            
+                }                                                                                                    
+            },
+            "moc": {
+                "compute": {
+                    "addr": "pman-radiology.k-apps.osh.massopen.cloud",
+                    "baseURLpath": "api/v1/cmd/",
+                    "status": "undefined"
+                },
+                "data": {
+                    "addr": "pfioh-radiology.k-apps.osh.massopen.cloud",
+                    "baseURLpath": "api/v1/cmd/",
+                    "status": "undefined"
+                }
+            },
+            "openshiftlocal": {
+                "compute": {
+                    "addr": "pman-myproject.127.0.0.1.nip.io",
+                    "authToken": "password",
+                    "baseURLpath": "api/v1/cmd/",
+                    "status": "undefined"
+                },
+                "data": {
+                    "addr": "pfioh-myproject.127.0.0.1.nip.io",
+                    "authToken": "password",
+                    "baseURLpath": "api/v1/cmd/",
+                    "status": "undefined"
+                }
+            }
+        }
+    },
+    "status": true
+}
+```
+
 ## ``set``
 
 ### ``pfurl`` calling syntax
@@ -103,9 +167,6 @@ pfurl --verb POST --raw \
             }
 }'
 ```
-
-
-# return payload
 
 _--30--_
 
