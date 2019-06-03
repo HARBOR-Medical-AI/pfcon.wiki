@@ -38,7 +38,7 @@ The ``msg`` payload of the REST interaction with ``pfcon`` is:
 Assuming satisfied preconditions, let's get some data in the internal tree dictionary of the process
 
 ```bash
-./pfurl --verb POST --raw \
+pfurl --verb POST --raw \
         --http ${HOST_IP}:5005/api/v1/cmd \
         --httpResponseBodyParse \
         --jsonwrapper 'payload' \
