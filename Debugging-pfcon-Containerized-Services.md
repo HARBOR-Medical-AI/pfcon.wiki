@@ -48,7 +48,7 @@ or, if you have *local* docker images:
 
 ### Create an "environment"
 
-The simplest way to debug is to open four terminals, say in a grid. In each terminal `cd` to the `CUBE` source repo. 
+The simplest way to debug is to open four terminals, say in a grid. In each terminal `cd` to the `pfcon` source repo. 
 
 Each terminal will be used to run a specific service. 
 
