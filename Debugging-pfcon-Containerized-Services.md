@@ -75,11 +75,19 @@ Now, do
 | --------------- | ---------------- | 
 | `# (  do nothing  )` | `# (  do nothing  )` | 
 
+for ease of copy/pasting, in Terminal 1 do
+
+```bash
+unmake ; sudo rm -fr FS; rm -fr FS ; make -d
+``
+
 Wait for execution in Terminal 1 to stop after ``pfcon`` has been restarted in interactive mode by the ``make`` script. Now, we can restart ``pfioh`` and ``pman`` (in that order).
 
 Note that the *local* in the below is only for cases where you have actually built local docker images (see the ``Dockerfile``) of each repo. 
 
 In many cases, esp with a source file mapping, the *local* is not needed.
+
+## Restart ``pman`` and ``pfioh`` in interactive mode
 
 Now, do
 
@@ -87,6 +95,36 @@ Now, do
 export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 ```
 
+### Create a host entry for ``pfioh_service`` and ``pman_service``
+
+The idea behind this debugging approach is to first start services with ``docker-compose`` and then restart then in interactive mode. Doing this, however, breaks the management of ``docker-compose`` and requires some tweaking. One of these tweaks is to add an entry in the ``/etc/hosts`` of the ``chris_dev_backend`` container for a host ``pfcon_service``. For example,
+
+```bash
+    10.23.130.106    pfioh_service
+    10.23.130.106    pman_service
+```
+
+where the IP *must* be the host IP of the machine you are running on. If you are using the standard FNNDSC bash environment with appropriate aliases, you could do (use appropriate IP for your host):
+
+```bash
+    dkee chris_dev "echo '${HOST_IP}   pfioh_service' >> /etc/hosts"
+    dkee chris_dev "echo '${HOST_IP}   pman_service' >> /etc/hosts"
+    dkee chris_dev "cat /etc/hosts"
+```
+
+where
+
+```bash
+alias dkl='docker ps -a'
+function dkee {
+        NAME=$1
+        CMD="$2"
+        ID=$(dkl | grep $NAME | head -n 1 | awk '{print $1}')
+        docker exec $ID  bash -c "$CMD"
+}
+```
+
+and ``dkee`` is a function that "executes" and "exits" some command within a container regex.
 
 | Terminal 1        | Terminal 2       |
 | ---------------   | ---------------- | 
