@@ -79,9 +79,9 @@ for ease of copy/pasting, in Terminal 1 do
 
 ```bash
 unmake ; sudo rm -fr FS; rm -fr FS ; make -d
-``
+```
 
-Wait for execution in Terminal 1 to stop after ``pfcon`` has been restarted in interactive mode by the ``make`` script. Now, we can restart ``pfioh`` and ``pman`` (in that order).
+Wait for execution in Terminal 1 to stop after ``pfcon`` has been restarted in interactive mode by the ``make`` script. Now, we can restart ``pfioh`` and ``pman`` (in that order -- see the next section since host entries in the ``pfcon`` container are needed).
 
 Note that the *local* in the below is only for cases where you have actually built local docker images (see the ``Dockerfile``) of each repo. 
 
