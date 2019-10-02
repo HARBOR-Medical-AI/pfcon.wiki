@@ -1,0 +1,35 @@
+# Overview
+
+This page documents the `pfurl` internal setting for accessing the MOC
+
+# Call
+
+```bash
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/service/moc",
+                "set":     {
+                    "compute": {
+                        "addr": "pman-radiology.k-apps.osh.massopen.cloud",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined",
+                        "authToken": "{Bu7H)FyWp{,e<"
+                    },
+                    "data": {
+                        "addr": "pfioh-radiology.k-apps.osh.massopen.cloud",
+                        "baseURLpath": "api/v1/cmd/",
+                        "status": "undefined",
+                        "authToken": "{Bu7H)FyWp{,e<"
+                    }
+                }
+            }
+}'
+```
+
+
+_-30-_
