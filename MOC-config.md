@@ -2,6 +2,12 @@
 
 This page documents the `pfurl` internal setting for accessing the MOC
 
+# pfcon service on fnndsc.childrens.harvard.edu
+
+```bash
+export HOST_IP=134.174.13.44
+```
+
 # Call
 
 ```bash
