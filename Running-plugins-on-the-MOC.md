@@ -34,7 +34,8 @@ pfurl --verb POST --raw \
                         "addr": "pfioh-radiology.k-apps.osh.massopen.cloud",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined",
-                        "authToken": "{Bu7H)FyWp{,e<"
+                        "authToken": "{Bu7H)FyWp{,e<",
+                        "serviceType": "openshift"
                     }
                 }
             }
