@@ -35,7 +35,7 @@ pfurl --verb POST --raw \
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined",
                         "authToken": "{Bu7H)FyWp{,e<",
-                        "serviceType": "openshift"
+                        "serviceMan": "openshift"
                     }
                 }
             }
