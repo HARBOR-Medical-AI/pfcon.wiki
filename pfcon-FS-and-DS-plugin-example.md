@@ -150,7 +150,7 @@ pfurl \
     "action": "coordinate",
     "meta-compute": {
         "auid": "chris",
-        "cmd": "python3 /usr/src/dircopy/dircopy.py /share/outgoing --saveinputmeta --saveoutputmeta --dir /share/incoming",
+        "cmd": "python3 /usr/src/dircopy/dircopy.py --saveinputmeta --saveoutputmeta --dir /share/incoming /share/outgoing",
         "container": {
             "manager": {
                 "app": "swarm.py",
