@@ -71,37 +71,42 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
 ```
 Note the ``service`` setting in the ``pfurl`` JSON payload. This designates the internal ``pfcon`` configuration that describes the location/machine hosting the remote ``pman`` and ``pfioh`` services. 
 
-#### Using the dockerized version of `pfurl`
+#### Hello Massachusetts Open Cloud (MOC):
 
-To use the dockerized version of `pfurl`, and assuming a `pfcon` on the given IP:
-
-##### Using the source repo 
-
-If you have [cloned](https://github.com/FNNDSC/pfcon/wiki/clone) the source repo, you can ``cd`` to the root directory and execute the docker helper scripts in the ``docker-bin`` directory.
+First, the `pfcon` proxy if this is being attempted from within a proxied environment:
 
 ```bash
-docker-bin/pfurl --verb POST --raw --http 172.17.0.2:5005/api/v1/cmd --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+pfurl --verb POST 
+      --raw 
+      --http ${HOST_IP}:5005/api/v1/cmd 
+      --httpResponseBodyParse 
+      --jsonwrapper 'payload' 
+      --msg \
  '{  "action": "hello",
          "meta": {
                  "askAbout":     "sysinfo",
                  "echoBack":     "Hi there!",
-                 "service":      "megalodon"
+                 "service":      "moc"
          }
  }' --quiet --jsonpprintindent 4 
 ```
 
-##### calling `docker` directly
+
+
+Now call the service
 
 ```bash
-docker run --name pfcon -v /home:/Users --rm -ti fnndsc/pfcon --verb POST \ 
-           --raw --http 172.17.0.2:5005/api/v1/cmd \ 
-           --httpResponseBodyParse --jsonwrapper 'payload' \ 
-           --msg \
+pfurl --verb POST 
+      --raw 
+      --http ${HOST_IP}:5005/api/v1/cmd 
+      --httpResponseBodyParse 
+      --jsonwrapper 'payload' 
+      --msg \
  '{  "action": "hello",
          "meta": {
                  "askAbout":     "sysinfo",
                  "echoBack":     "Hi there!",
-                 "service":      "megalodon"
+                 "service":      "moc"
          }
  }' --quiet --jsonpprintindent 4 
 ```
