@@ -83,10 +83,12 @@ pfurl --verb POST --raw \
       --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/self/httpProxy",
+                "var":     "/self",
                 "set":     {
-                    "httpSpec":   "http://proxy.tch.harvard.edu"
-                    "use":        True
+                    "httpProxy": {
+                        "httpSpec":   "http://proxy.tch.harvard.edu"
+                        "use":        True
+                    }
                 }
             }
 }'
