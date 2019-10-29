@@ -76,11 +76,11 @@ Note the ``service`` setting in the ``pfurl`` JSON payload. This designates the 
 First, the `pfcon` proxy if this is being attempted from within a proxied environment:
 
 ```bash
-pfurl --verb POST 
-      --raw 
-      --http ${HOST_IP}:5005/api/v1/cmd 
-      --httpResponseBodyParse 
-      --jsonwrapper 'payload' 
+pfurl --verb POST \
+      --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
       --msg \
  '{  "action": "hello",
          "meta": {
@@ -96,11 +96,11 @@ pfurl --verb POST
 Now call the service
 
 ```bash
-pfurl --verb POST 
-      --raw 
-      --http ${HOST_IP}:5005/api/v1/cmd 
-      --httpResponseBodyParse 
-      --jsonwrapper 'payload' 
+pfurl --verb POST \
+      --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
       --msg \
  '{  "action": "hello",
          "meta": {
