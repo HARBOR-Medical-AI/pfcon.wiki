@@ -168,6 +168,27 @@ pfurl --verb POST --raw \
 }'
 ```
 
+
+### set a PROXY:
+
+```bash
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/self/httpProxy",
+                "set":     {
+                    "httpSpec":   "http://proxy.tch.harvard.edu"
+                    "use":        True
+                }
+            }
+}'
+```
+
+
 _--30--_
 
 
