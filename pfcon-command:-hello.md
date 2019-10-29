@@ -73,25 +73,24 @@ Note the ``service`` setting in the ``pfurl`` JSON payload. This designates the 
 
 #### Hello Massachusetts Open Cloud (MOC):
 
-First, the `pfcon` proxy if this is being attempted from within a proxied environment:
+First, set the `pfcon` proxy if this is being attempted from within a proxied environment:
 
 ```bash
-pfurl --verb POST \
-      --raw \
+pfurl --verb POST --raw \
       --http ${HOST_IP}:5005/api/v1/cmd \
       --httpResponseBodyParse \
       --jsonwrapper 'payload' \
       --msg \
- '{  "action": "hello",
-         "meta": {
-                 "askAbout":     "sysinfo",
-                 "echoBack":     "Hi there!",
-                 "service":      "moc"
-         }
- }' --quiet --jsonpprintindent 4 
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/self/httpProxy",
+                "set":     {
+                    "httpSpec":   "http://proxy.tch.harvard.edu"
+                    "use":        True
+                }
+            }
+}'
 ```
-
-
 
 Now call the service
 
