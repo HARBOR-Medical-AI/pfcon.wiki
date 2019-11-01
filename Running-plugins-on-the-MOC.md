@@ -42,7 +42,7 @@ pfurl --verb POST --raw \
 }'
 ```
 
-Set and optional proxy if in a proxied network:
+Set an optional proxy if in a proxied network:
 
 ```bash
 pfurl --verb POST --raw \
