@@ -42,4 +42,25 @@ pfurl --verb POST --raw \
 }'
 ```
 
+Set and optional proxy if in a proxied network:
+
+```bash
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/self",
+                "set":     {
+                     "httpProxy": {
+                        "httpSpec": "http://proxy.tch.harvard.edu:3128",
+                        "use":  true
+                    }
+                }
+            }
+}'
+```
+
 _-30-_
