@@ -182,7 +182,7 @@ pfurl --verb POST --raw \
                 "var":     "/self/httpProxy",
                 "set":     {
                     "httpSpec":   "http://proxy.tch.harvard.edu",
-                    "use":        True
+                    "use":        true
                 }
             }
 }'
