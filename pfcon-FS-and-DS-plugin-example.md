@@ -56,7 +56,7 @@ Internal pfdicom_tagSub Version: 1.4.6
 
 ### Base directory
 
-Make sure you are in the base directory of the ChRIS_ultron_backEnd (CUBE) repo:
+Make sure you are in the base directory of the `pfcon` repo:
 
 ```bash
 git clone https://github.com/FNNDSC/pfcon.git
