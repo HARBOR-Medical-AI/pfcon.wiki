@@ -22,7 +22,7 @@ pfurl --verb POST --raw \
       --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/moc",
+                "var":     "/service/mocppc64",
                 "set":     {
                     "compute": {
                         "addr": "128.31.28.109:5010",
@@ -34,7 +34,7 @@ pfurl --verb POST --raw \
                         "addr": "128.31.28.109:5055",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined",
-                        "authToken": "{Bu7H)FyWp{,e<",
+                        "authToken": "{Bu7H)FyWp{,e<"
                     }
                 }
             }
@@ -71,7 +71,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
     "meta": {
                 "askAbout":     "sysinfo",
                 "echoBack":      "Hi there!",
-                "service":       "moc"
+                "service":       "mocppc64"
             }
 }'
 ```
