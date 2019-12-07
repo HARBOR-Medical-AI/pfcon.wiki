@@ -62,4 +62,18 @@ pfurl --verb POST --raw \
 }'
 ```
 
+Test with a `hello`
+
+```
+pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
+        --httpResponseBodyParse --jsonwrapper 'payload' --msg \
+'{  "action": "hello",
+    "meta": {
+                "askAbout":     "sysinfo",
+                "echoBack":      "Hi there!",
+                "service":       "ppc64"
+            }
+}'
+```
+
 _-30-_
