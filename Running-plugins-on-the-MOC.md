@@ -1,4 +1,4 @@
-# Running plugins on the MOC
+# Running plugins on the MOC (x86_64)
 
 ## Overview
 
