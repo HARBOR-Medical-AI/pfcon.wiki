@@ -6,10 +6,10 @@ This page documents some `pfcon` related commands for executing plugins on the M
 
 ## Service access
 
-Set the access IP to `fnndsc.childrens.harvard.edu`
+Set the access IP to the machine running `pfcon`
 
 ```bash
-export HOST_IP=134.174.13.44
+export HOST_IP=localhost
 ```
 
 # Call
@@ -25,17 +25,16 @@ pfurl --verb POST --raw \
                 "var":     "/service/moc",
                 "set":     {
                     "compute": {
-                        "addr": "pman-radiology.k-apps.osh.massopen.cloud",
+                        "addr": "128.31.28.109:5010",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined",
                         "authToken": "{Bu7H)FyWp{,e<"
                     },
                     "data": {
-                        "addr": "pfioh-radiology.k-apps.osh.massopen.cloud",
+                        "addr": "128.31.28.109:5055",
                         "baseURLpath": "api/v1/cmd/",
                         "status": "undefined",
                         "authToken": "{Bu7H)FyWp{,e<",
-                        "serviceMan": "openshift"
                     }
                 }
             }
