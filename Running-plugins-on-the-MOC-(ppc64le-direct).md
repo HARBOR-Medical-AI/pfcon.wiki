@@ -22,7 +22,7 @@ pfurl --verb POST --raw \
       --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/moc",
+                "var":     "/service/mocppc",
                 "set":     {
                     "compute": {
                         "addr": "128.31.28.109:5010",
