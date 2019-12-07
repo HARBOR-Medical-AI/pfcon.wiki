@@ -22,7 +22,7 @@ pfurl --verb POST --raw \
       --msg \
 '{  "action": "internalctl",
     "meta": {
-                "var":     "/service/mocppc",
+                "var":     "/service/moc",
                 "set":     {
                     "compute": {
                         "addr": "128.31.28.109:5010",
@@ -71,7 +71,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
     "meta": {
                 "askAbout":     "sysinfo",
                 "echoBack":      "Hi there!",
-                "service":       "ppc64"
+                "service":       "moc"
             }
 }'
 ```
