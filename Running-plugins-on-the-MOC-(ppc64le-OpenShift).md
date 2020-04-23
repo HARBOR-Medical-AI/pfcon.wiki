@@ -90,7 +90,7 @@ pfurl --verb POST --raw \
          }' --quiet --authToken 'password'
 ```
 
-# Saying hello to `pfioh` on the MOC Power9 Cluster:
+## Saying hello to `pfioh` on the MOC Power9 Cluster:
 
 ```
 pfurl --verb POST --raw \
