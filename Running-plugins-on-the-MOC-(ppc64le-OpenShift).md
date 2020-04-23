@@ -12,7 +12,7 @@ Set the access IP to the machine running `pfcon`. This snippet sets a variable `
 export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}' | head -n 1)
 ```
 
-# Call
+## Call
 
 ```bash
 pfurl --verb POST --raw \
@@ -41,7 +41,7 @@ pfurl --verb POST --raw \
     }'
 ```
 
-# Set an optional proxy if in a proxied network:
+## Set an optional proxy if in a proxied network:
 
 ```bash
 pfurl --verb POST --raw \
@@ -62,7 +62,7 @@ pfurl --verb POST --raw \
 }'
 ```
 
-# Test with a `hello`
+## Test with a `hello`
 
 ```
 pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
@@ -76,7 +76,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
 }'
 ```
 
-# Saying hello to `pman` on the MOC Power9 Cluster:
+## Saying hello to `pman` on the MOC Power9 Cluster:
 
 ```
 pfurl --verb POST --raw \
