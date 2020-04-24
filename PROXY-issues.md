@@ -23,5 +23,20 @@ pfurl --verb POST --raw \
 ## Set proxy
 
 ```
-
+pfurl --verb POST --raw \
+      --http ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
+'{  "action": "internalctl",
+    "meta": {
+                "var":     "/self",
+                "set":     {
+                     "httpProxy": {
+                        "httpSpec": "http://proxy.tch.harvard.edu:3128",
+                        "use":  true
+                    }
+                }
+            }
+}'
 ```
