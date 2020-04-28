@@ -107,7 +107,7 @@ export DICOMDIR=$(pwd)/SAG-anon
 The PUSH operation relies on the command line app, ``swift``. The app is just a ``pip install`` away
 
 ```bash
-pip install swift
+pip install python-swiftclient
 ```
 
 Now, use the ``swiftCtl.sh`` script to push the data
