@@ -77,7 +77,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
 ```
 
 ## Saying hello to `pman` on the MOC Power9 Cluster:
-### Two routes: 
+### Two possible routes you can use to say hello to pman: 
 
 ```
 pfurl --verb POST --raw \
