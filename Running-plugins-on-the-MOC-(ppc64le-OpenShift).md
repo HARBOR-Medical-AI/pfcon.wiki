@@ -40,7 +40,33 @@ pfurl --verb POST --raw \
                 }
     }'
 ```
-
+### The route currently not working:
+```bash
+pfurl --verb POST --raw \
+      --http  ${HOST_IP}:5005/api/v1/cmd \
+      --httpResponseBodyParse \
+      --jsonwrapper 'payload' \
+      --msg \
+    '{  "action": "internalctl",
+        "meta": {
+                    "var":     "/service/moc-ppc64le",
+                    "set":     {
+                        "compute": {
+                            "addr": "pman-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pman/",
+                            "baseURLpath": "api/v1/cmd/",
+                            "status": "undefined",
+                            "authToken": "password"
+                        },
+                        "data": {
+                            "addr": "pfioh-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pfioh/",
+                            "baseURLpath": "api/v1/cmd/",
+                            "status": "undefined",
+                            "authToken": "password"
+                        }
+                    }
+                }
+    }'
+```
 ## Set an optional proxy if in a proxied network:
 
 ```bash
