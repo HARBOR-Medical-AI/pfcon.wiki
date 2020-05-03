@@ -13,7 +13,7 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}' | head 
 ```
 
 ## Call
-
+### The routes that are currently working:
 ```bash
 pfurl --verb POST --raw \
       --http  ${HOST_IP}:5005/api/v1/cmd \
@@ -25,7 +25,7 @@ pfurl --verb POST --raw \
                     "var":     "/service/moc-ppc64le",
                     "set":     {
                         "compute": {
-                            "addr": "pman-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pman/",
+                            "addr": "pman2-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/",
                             "baseURLpath": "api/v1/cmd/",
                             "status": "undefined",
                             "authToken": "password"
