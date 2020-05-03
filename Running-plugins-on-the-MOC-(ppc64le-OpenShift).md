@@ -64,7 +64,7 @@ pfurl --verb POST --raw \
 
 ## Test with a `hello`
 
-```
+```bash
 pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
         --httpResponseBodyParse --jsonwrapper 'payload' --msg \
 '{  "action": "hello",
@@ -79,7 +79,7 @@ pfurl --verb POST --raw --http ${HOST_IP}:5005/api/v1/cmd   \
 ## Saying hello to `pman` on the MOC Power9 Cluster:
 ### Two possible routes you can use to say hello to pman: 
 
-```
+```bash
 pfurl --verb POST --raw \
       --http pman2-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/api/v1/cmd \
       --jsonwrapper 'payload' --msg \
@@ -91,7 +91,7 @@ pfurl --verb POST --raw \
          }' --quiet --authToken 'password'
 ```
 
-```
+```bash
 pfurl --verb POST --raw \
       --http pman-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pman/api/v1/cmd \
       --jsonwrapper 'payload' --msg \
@@ -105,7 +105,7 @@ pfurl --verb POST --raw \
 
 ## Saying hello to `pfioh` on the MOC Power9 Cluster:
 
-```
+```bash
 pfurl --verb POST --raw \
       --http pfioh-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pfioh/api/v1/cmd \
       --jsonwrapper 'payload' --msg \
