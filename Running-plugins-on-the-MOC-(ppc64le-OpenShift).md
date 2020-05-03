@@ -107,7 +107,7 @@ pfurl --verb POST --raw \
 
 ```
 pfurl --verb POST --raw \
-      --http pfioh-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pman/api/v1/cmd \
+      --http pfioh-ppc64le-benchmarking-chris-on-the-moc.p9-apps.osh.massopen.cloud/pfioh/api/v1/cmd \
       --jsonwrapper 'payload' --msg \
          '{  "action": "hello",
                  "meta": {
