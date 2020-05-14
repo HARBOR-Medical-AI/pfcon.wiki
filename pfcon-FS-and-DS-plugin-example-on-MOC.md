@@ -325,6 +325,7 @@ pfurl \
             "key": "%meta-store"
         },
         "service": "host",
+        "serviceMan": "openshift",
         "specialHandling": {
             "cleanup": true,
             "op": "plugin"
