@@ -22,7 +22,7 @@ apt-get install -y libssl-dev libcurl4-openssl-dev
 
 ```bash
 docker pull fnndsc/pl-pfdicom_tagextract
-docker pull fnndsc/pf-pfdicom_tagsub
+docker pull fnndsc/pl-pfdicom_tagsub
 ```
 
 and check versions:
