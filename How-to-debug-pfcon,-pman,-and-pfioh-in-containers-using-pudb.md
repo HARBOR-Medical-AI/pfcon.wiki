@@ -29,7 +29,7 @@ stdin_open: true
 tty: true
 ```
 
-In the same file, replace the default image within the ``image:`` section to ``pman_test``:
+In the same file, replace the default image within the ``image:`` section to ``pman_test`` within ``pman_service``:
 ```bash
 image: pman_test
 ```
