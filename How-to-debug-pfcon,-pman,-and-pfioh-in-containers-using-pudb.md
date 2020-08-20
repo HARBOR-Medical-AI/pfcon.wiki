@@ -29,7 +29,7 @@ stdin_open: true
 tty: true
 ```
 
-In the same file, replace the default image within the ``image:`` section to ``pman_test`` within ``pman_service``:
+In the same file, replace the default image within the ``image:`` section to ``pman_test`` in ``pman_service``:
 ```bash
 image: pman_test
 ```
@@ -44,7 +44,6 @@ In summary, the ``pman_service`` section of ``docker-compose.yml`` should look s
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./FS/remote:/hostFS/storeBase
-      - ../pman/pman/pman.py:/usr/local/lib/python3.6/dist-packages/pman/pman.py
     ports:
       - "5010:5010"
     stdin_open: true
