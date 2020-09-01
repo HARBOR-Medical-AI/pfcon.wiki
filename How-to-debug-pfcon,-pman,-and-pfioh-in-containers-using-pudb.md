@@ -19,19 +19,16 @@ from pudb import set_trace; set_trace()
 
 
 ### Enable input stream and Interaction with the container
-In the ``pman`` directory, build the new docker image:
-```bash
-docker build . -t pman_test 
-```
+
 In the ``pfcon`` directory, modify the ``docker-compose.yml`` file.  Add these two lines just above the ``labels:`` section of the ``pman_service``:
 ```bash
 stdin_open: true
 tty: true
 ```
 
-In the same file, replace the default image within the ``image:`` section to ``pman_test`` in ``pman_service``:
+In the same file, add the following line to the ``volumes:`` section in ``pman_service``:
 ```bash
-image: pman_test
+- ../pman/pman/pman.py:/usr/local/lib/python3.8/dist-packages/pman/pman.py
 ```
 
 In summary, the ``pman_service`` section of ``docker-compose.yml`` should look something similar to this:
@@ -39,11 +36,12 @@ In summary, the ``pman_service`` section of ``docker-compose.yml`` should look s
   pman_service:
     environment:
       - STOREBASE
-    image:  pman_test
+    image:  ${PMANREPO}/pman${TAG}
     command: ["--rawmode", "1", "--http", "--port", "5010", "--listeners", "12", "--verbosity", "1"]
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./FS/remote:/hostFS/storeBase
+      - ../pman/pman/pman.py:/usr/local/lib/python3.8/dist-packages/pman/pman.py
     ports:
       - "5010:5010"
     stdin_open: true
