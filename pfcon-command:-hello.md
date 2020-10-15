@@ -43,7 +43,7 @@ Saying ``hello`` to ``pfcon`` using ``http``:
 
 ```bash
 http POST http://${HOST_IP}:5005/api/v1/cmd \
-Content-Type:application/vnd.collection+json \
+Content-Type:application/x-www-form-urlencoded \
 Accept:application/vnd.collection+json \
 payload:='{  "action": "hello",
     "meta": {
