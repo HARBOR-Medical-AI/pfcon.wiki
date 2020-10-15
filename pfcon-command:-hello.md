@@ -54,6 +54,27 @@ payload:='{  "action": "hello",
 }'
 ```
 
+### Python example
+
+```python
+from requests import post
+​
+url = 'http://pfcon:5005/api/v1/cmd' # adapt this
+request_body = {
+    'payload': {
+        'action': 'hello',
+        'meta': {
+            'askAbout': 'sysinfo', 'echoBack': 'Hi there!', 'service': 'host'
+        }
+    }
+}
+headers = {'content-type': 'application/x-www-form-urlencoded'}
+​
+response = post(url, json=request_body, headers=headers)
+
+print(f'Received response with content: {response.content}')
+```
+
 ### ``pfurl`` calling syntax
 
 Assuming satisfied preconditions, let's say ``hello`` to ``pfcon``. It will in turn ask each of ``pfioh`` and ``pman`` ``hello`` and return the response.
