@@ -141,11 +141,15 @@ pfurl --verb POST \
  }' --quiet --jsonpprintindent 4 
 ```
 
-# return payload
+### return payload
 
-The returned JSON string from the call:
+A valid sample response body:
 
 ```json
+200 OK
+Content-Type: text/html; charset=UTF-8
+Content-Length: 7672
+
 {
     "d_ret": {
         "sysinfo": {
