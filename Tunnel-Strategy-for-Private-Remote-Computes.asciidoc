@@ -46,7 +46,7 @@ After the server starts up, add public SSH keys to `./tunnel/.ssh/authorized_key
 
 == Satelites
 
-Run `ssh-keygen` (do not specify a password) and move 
+Run `ssh-keygen` (do not specify a password). `id_rsa` needs to be passed to `autossh` (in this example, we use a volume) and `id_rsa.pub` needs to be copied to the backend's SSH "tunnels" server.
 
 .docker-compose.yml
 [source,yaml]
