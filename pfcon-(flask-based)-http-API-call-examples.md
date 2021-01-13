@@ -7,8 +7,26 @@
 Submit `fs` plugin for execution using any local zip file:
 
 ```bash
-http -f POST http://localhost:5006/api/v1/ cmd_args='--saveinputmeta --saveoutputmeta --dir cube/uploads' cmd_path_flags='--dir' auid=cube number_of_workers=1 cpu_limit=1000 memory_limit=200 gpu_limit=0 image=fnndsc/pl-dircopy selfexec=dircopy.py selfpath=/usr/src/dircopy execshell=python3 type=fs data_file@/tmp/sbin/in/lolo.zip jid=chris-jid-1
+http -f POST http://localhost:5006/api/v1/ cmd_args='--saveinputmeta --saveoutputmeta --dir cube/uploads' cmd_path_flags='--dir' auid=cube number_of_workers=1 cpu_limit=1000 memory_limit=200 gpu_limit=0 image=fnndsc/pl-simplefsapp selfexec=simplefsapp.py selfpath=/usr/src/simplefsapp execshell=python3 type=fs data_file@/tmp/sbin/in/lolo.zip jid=chris-jid-1
 ```
 
+Submit `ds` plugin for execution using any local zip file:
 
+```bash
+http -f POST http://localhost:5006/api/v1/ cmd_args='--saveinputmeta --saveoutputmeta --prefix lolo' auid=cube number_of_workers=1 cpu_limit=1000 memory_limit=200 gpu_limit=0 image=fnndsc/pl-simpledsapp selfexec=simpledsapp.py selfpath=/usr/src/simpledsapp execshell=python3 type=ds data_file@/Users/jbernal/work/labsoft/Django_projects/ChRIS_ultron_backEnd/ts/lolo.txt.zip jid=chris-jid-2
+```
+
+### Using curl:
+
+Submit `fs` plugin for execution using any local zip file:
+
+```bash
+curl -F cmd_args='--saveinputmeta --saveoutputmeta --dir cube/uploads' -F cmd_path_flags='--dir' -F auid=cube -F number_of_workers=1 -F cpu_limit=1000 -F memory_limit=200 -F gpu_limit=0 -F image=fnndsc/pl-simplefsapp -F selfexec=simplefsapp.py -F selfpath=/usr/src/simplefsapp -F execshell=python3 -F type=fs -F data_file=@/Users/jbernal/work/labsoft/Django_projects/ChRIS_ultron_backEnd/ts/lolo.txt.zip -F jid=chris-jid-1 http://localhost:5006/api/v1/
+```
+
+Submit `ds` plugin for execution using any local zip file:
+
+```bash
+curl -F cmd_args='--saveinputmeta --saveoutputmeta --prefix lolo' -F auid=cube -F number_of_workers=1 -F cpu_limit=1000 -F memory_limit=200 -F gpu_limit=0 -F image=fnndsc/pl-simpledsapp -F selfexec=simpledsapp.py -F selfpath=/usr/src/simpledsapp -F execshell=python3 -F type=ds -F data_file=@/Users/jbernal/work/labsoft/Django_projects/ChRIS_ultron_backEnd/ts/lolo.txt.zip -F jid=chris-jid-2 http://localhost:5006/api/v1/
+```
 
