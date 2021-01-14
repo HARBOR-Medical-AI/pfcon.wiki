@@ -31,6 +31,10 @@ Submit `ds` plugin for execution using any local zip file:
 curl -F cmd_args='--saveinputmeta --saveoutputmeta --prefix lolo' -F auid=cube -F number_of_workers=1 -F cpu_limit=1000 -F memory_limit=200 -F gpu_limit=0 -F image=fnndsc/pl-simpledsapp -F selfexec=simpledsapp.py -F selfpath=/usr/src/simpledsapp -F execshell=python3 -F type=ds -F data_file=@/Users/jbernal/work/labsoft/Django_projects/ChRIS_ultron_backEnd/ts/lolo.txt.zip -F jid=chris-jid-2 http://localhost:5006/api/v1/
 ```
 
+### Arguments of type `path` or `unextpath`
+
+If a plugin's `cmd_args` string contains flags with arguments of type `path` or `unextpath` then those flags should be included in the optional `cmd_path_flags` string. This string represents a comma separated list of flags. This way `pfcon` server will know that it has to substitute the local path specified by the flag by an actual path in the cloud.
+
 
 ## Check on a plugin execution status
 
