@@ -1,5 +1,6 @@
 # pfcon (flask-based) http API call examples
 
+
 ## Submit plugin for execution
 
 ### Using [HTTPie](https://httpie.org/) REST API client:
@@ -30,3 +31,32 @@ Submit `ds` plugin for execution using any local zip file:
 curl -F cmd_args='--saveinputmeta --saveoutputmeta --prefix lolo' -F auid=cube -F number_of_workers=1 -F cpu_limit=1000 -F memory_limit=200 -F gpu_limit=0 -F image=fnndsc/pl-simpledsapp -F selfexec=simpledsapp.py -F selfpath=/usr/src/simpledsapp -F execshell=python3 -F type=ds -F data_file=@/Users/jbernal/work/labsoft/Django_projects/ChRIS_ultron_backEnd/ts/lolo.txt.zip -F jid=chris-jid-2 http://localhost:5006/api/v1/
 ```
 
+
+## Check on a plugin execution status
+
+### Using [HTTPie](https://httpie.org/) REST API client:
+
+```bash
+http http://localhost:5006/api/v1/chris-jid-2/
+```
+
+### Using curl:
+
+```bash
+curl http://localhost:5006/api/v1/chris-jid-2/
+```
+
+
+## Download the output files of a previously submitted plugin that has already finished
+
+### Using [HTTPie](https://httpie.org/) REST API client:
+
+```bash
+http --download http://localhost:5006/api/v1/chris-jid-2/file/
+```
+
+### Using curl:
+
+```bash
+curl http://localhost:5006/api/v1/chris-jid-2/file/ --output file.zip
+```
