@@ -15,4 +15,5 @@
 
    The port on which to run. Defaults to `5055`.
 
-* `--man <command>`
+* `--storeBase <storagePath>`
+   A file system location in the network space accessible to ``pfcon`` that is used to unpack received files and also store results of processing.
