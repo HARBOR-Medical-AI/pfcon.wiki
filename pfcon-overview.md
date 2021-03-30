@@ -16,7 +16,3 @@
    The port on which to run. Defaults to `5055`.
 
 * `--man <command>`
-
-   Not yet implemented.
-
-_--30--_
