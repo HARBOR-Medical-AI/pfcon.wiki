@@ -74,16 +74,16 @@ curl http://localhost:30006/api/v1/chris-jid-2/file/ --output file.zip
 ```
 
 
-## Delete the output files of a previously submitted plugin that has already finished from the remote environment
+## Delete a previously submitted plugin from the remote environment
 
 ### Using [HTTPie](https://httpie.org/) REST API client:
 
 ```bash
-http delete http://localhost:30006/api/v1/chris-jid-2/file/
+http delete http://localhost:30006/api/v1/chris-jid-2/
 ```
 
 ### Using curl:
 
 ```bash
-curl -x "DELETE" http://localhost:30006/api/v1/chris-jid-2/file/
+curl -x "DELETE" http://localhost:30006/api/v1/chris-jid-2/
 ```
