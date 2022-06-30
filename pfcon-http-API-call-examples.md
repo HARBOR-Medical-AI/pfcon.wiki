@@ -11,6 +11,11 @@ zip test.zip test.txt
 
 ## Submit plugin for execution
 
+WARNING: THESE EXAMPLES ARE OUT OF DATE.
+
+Please help contribute: update usage to support the change introduced in
+https://github.com/FNNDSC/pfcon/commit/49f545f179098982b547235194971e3be56390ef
+
 ### Using [HTTPie](https://httpie.org/) REST API client:
 
 Submit `fs` plugin for execution using any local zip file:
