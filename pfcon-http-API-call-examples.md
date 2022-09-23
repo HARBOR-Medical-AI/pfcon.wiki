@@ -56,7 +56,7 @@ curl -H "Authorization: Bearer <token>" -F args=--saveinputmeta -F args=--saveou
 
 ### Arguments of type `path` or `unextpath`
 
-If a plugin's `cmd_args` string contains flags with arguments of type `path` or `unextpath` then those flags should be included in the optional `cmd_path_flags` string (as in the `fs` plugin example above). This string represents a comma separated list of flags. This way `pfcon` server will know that it has to substitute the local path specified by the flag by an actual path in the cloud.
+If a plugin's `args` list contains flags with arguments of type `path` or `unextpath` then those flags should be included in the optional `args_path_flags` list (as in the `fs` plugin example above). This way `pfcon` server will know that it has to substitute the local path specified by the flag by an actual path in the cloud.
 
 
 ## Check on a plugin execution status
