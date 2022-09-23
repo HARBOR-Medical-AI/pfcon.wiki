@@ -11,7 +11,7 @@ zip test.zip test.txt
 
 ## Submit plugin for execution
 
-Updated usage to support the change introduced in
+**Note**: Usage here has been updated to support the change introduced in
 https://github.com/FNNDSC/pfcon/commit/49f545f179098982b547235194971e3be56390ef
 
 ### Using [HTTPie](https://httpie.org/) REST API client:
