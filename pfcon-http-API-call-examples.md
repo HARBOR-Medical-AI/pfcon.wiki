@@ -64,13 +64,13 @@ If a plugin's `args` list contains flags with arguments of type `path` or `unext
 ### Using [HTTPie](https://httpie.org/) REST API client:
 
 ```bash
-http http://localhost:30006/api/v1/chris-jid-2/ "Authorization: Bearer <token>"
+http http://localhost:30006/api/v1/jobs/chris-jid-2/ "Authorization: Bearer <token>"
 ```
 
 ### Using curl:
 
 ```bash
-curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/chris-jid-2/
+curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/jobs/chris-jid-2/
 ```
 
 
@@ -79,13 +79,13 @@ curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/chris-jid-
 ### Using [HTTPie](https://httpie.org/) REST API client:
 
 ```bash
-http --download http://localhost:30006/api/v1/chris-jid-2/file/ "Authorization: Bearer <token>"
+http --download http://localhost:30006/api/v1/jobs/chris-jid-2/file/ "Authorization: Bearer <token>"
 ```
 
 ### Using curl:
 
 ```bash
-curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/chris-jid-2/file/ --output file.zip
+curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/jobs/chris-jid-2/file/ --output file.zip
 ```
 
 
@@ -94,11 +94,11 @@ curl -H "Authorization: Bearer <token>" http://localhost:30006/api/v1/chris-jid-
 ### Using [HTTPie](https://httpie.org/) REST API client:
 
 ```bash
-http delete http://localhost:30006/api/v1/chris-jid-2/ "Authorization: Bearer <token>"
+http delete http://localhost:30006/api/v1/jobs/chris-jid-2/ "Authorization: Bearer <token>"
 ```
 
 ### Using curl:
 
 ```bash
-curl -H "Authorization: Bearer <token>" -x "DELETE" http://localhost:30006/api/v1/chris-jid-2/
+curl -H "Authorization: Bearer <token>" -x "DELETE" http://localhost:30006/api/v1/jobs/chris-jid-2/
 ```
